@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>โปรโมชั่น SYSTEM PARTS - มกราคม 2569</title>
+<style>
+:root {
+  --primary: #FFC400;
+  --dark: #1F2937;
+  --gray: #F3F4F6;
+  --border: rgba(31,41,55,.12);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, 'Noto Sans Thai';
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 20px 60px rgba(0,0,0,.3);
+  margin-bottom: 20px;
+  border-left: 8px solid var(--primary);
+  animation: slideDown 0.6s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h1 {
+  color: var(--dark);
+  font-size: 28px;
+  margin-bottom: 15px;
+  font-weight: 800;
+}
+
+.tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.tag {
+  background: var(--primary);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--dark);
+  display: inline-block;
+}
+
+.tag.gray {
+  background: var(--gray);
+}
+
+.info-boxes {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.info-box {
+  background: rgba(255,196,0,.15);
+  border: 2px solid rgba(255,196,0,.4);
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.info-box h3 {
+  color: var(--dark);
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.info-box ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.info-box li {
+  padding: 8px 0;
+  padding-left: 20px;
+  position: relative;
+  color: #374151;
+  font-size: 14px;
+}
+
+.info-box li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+  font-weight: bold;
+}
+
+.section {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,.15);
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.section h2 {
+  color: var(--dark);
+  font-size: 22px;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid var(--primary);
+  display: inline-block;
+}
+
+.section h3 {
+  color: var(--dark);
+  font-size: 18px;
+  margin: 20px 0 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,.08);
+}
+
+thead {
+  background: var(--dark);
+  color: white;
+}
+
+th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+td {
+  padding: 15px;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+tbody tr:hover {
+  background: rgba(255,196,0,.08);
+  transition: all 0.3s ease;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.highlight {
+  background: var(--primary);
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-weight: 800;
+  display: inline-block;
+}
+
+.note {
+  background: rgba(255,196,0,.15);
+  border-left: 4px solid var(--primary);
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.promo-box {
+  background: linear-gradient(135deg, rgba(255,196,0,.2), rgba(255,196,0,.05));
+  border: 2px solid var(--primary);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 15px 0;
+}
+
+.footer {
+  text-align: center;
+  color: white;
+  padding: 20px;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 22px;
+  }
+  
+  .section {
+    padding: 20px;
+  }
+  
+  table {
+    font-size: 12px;
+  }
+  
+  th, td {
+    padding: 10px;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    <h1>🎯 โปรโมชั่น SYSTEM PARTS – เดือนมกราคม 2569</h1>
+    
+    <div class="tags">
+      <span class="tag">B2C + B2B</span>
+      <span class="tag gray">ใช้ได้ทุกสาขา</span>
+      <span class="tag gray">อัปเดตล่าสุด: ม.ค. 2569</span>
+    </div>
+
+    <div class="info-boxes">
+      <div class="info-box">
+        <h3>📋 วัตถุประสงค์ของโปร</h3>
+        <ul>
+          <li>เพิ่มยอดขาย "อะไหล่" และกระตุ้นการเข้าอู่ติดตั้ง</li>
+          <li>ดึงลูกค้าใหม่ให้ทดลองใช้บริการ และเพิ่มความเชื่อมั่นผ่านรีวิว GoogleMap</li>
+          <li>เพิ่มมูลค่างานช่วงล่าง/พวงมาลัย/เบรก โดยเชื่อมกับบริการตั้งศูนย์สาขาท่าอิฐ</li>
+          <li>ขยายการอู่/ร้านอะไหล่คู่ค้า ด้วยโปร B2B และกติกาเครดิตที่ชัดเจน</li>
+        </ul>
+      </div>
+
+      <div class="info-box">
+        <h3>⚙️ กติกา/เงื่อนไขรวม</h3>
+        <ul>
+          <li>ส่วนลดเป็นไปตามรายการและเงื่อนไขที่ระบุในแต่ละหัวข้อ (B2C / B2B)</li>
+          <li>ส่วน "เข้าอู่ติดตั้ง + รีวิว GoogleMap" ต้องติดตั้งที่อู่ SYSTEM PARTS และทำรีวิวตามเงื่อนไขก่อนรับส่วนลด</li>
+          <li>ส่วน "เข้าตั้งศูนย์ (เฉพาะท่าอิฐ)" ใช้ได้เฉพาะสาขาท่าอิฐเท่านั้น (รายการที่ไม่เกี่ยวข้องแสดงเป็น "-")</li>
+          <li>โปรบางรายการอาจต้องนัดหมายล่วงหน้า/ตรวจสอบสต็อก กรุณาจองคิวกับสาขา</li>
+          <li>บริษัทขอสงวนสิทธิ์ในการเปลี่ยนแปลงเงื่อนไข/ยุติโปร โดยไม่ต้องแจ้งให้ทราบล่วงหน้า</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>1️⃣ B2C – ตารางซื้ออะไหล่ และเข้าอู่ซ่อม + รีวิว GoogleMap</h2>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>สินค้า</th>
+          <th>ส่วนลดเฉพาะซื้ออะไหล่</th>
+          <th>ส่วนลดสำหรับซื้อ + ติดตั้ง + เข้าอู่ + รีวิว GoogleMap</th>
+          <th>สำหรับติดตั้งอู่ที่ท่าอิฐ (ตั้งศูนย์)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>เครื่องยนต์(LongBlock)</b></td>
+          <td><span class="highlight">ลด 15%</span></td>
+          <td>เข้าอู่ติดตั้ง + รีวิว GoogleMap: <span class="highlight">ลด 17%</span></td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>เทอร์โบ NewAir</td>
+          <td><span class="highlight">ลด 5%</span></td>
+          <td>เข้าอู่ติดตั้ง + รีวิว GoogleMap: <span class="highlight">ลด 12%</span></td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>กาสูบ S&H</td>
+          <td><span class="highlight">ลด 5%</span></td>
+          <td>เข้าอู่ติดตั้ง + รีวิว GoogleMap: <span class="highlight">ลด 12%</span></td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>คอยล์จุดระเบิด TOP</td>
+          <td><span class="highlight">ลด 10%</span></td>
+          <td>เข้าอู่ติดตั้ง + รีวิว GoogleMap: <span class="highlight">ลด 15%</span></td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>สายหัวเทียน TOP</td>
+          <td><span class="highlight">ลด 10%</span></td>
+          <td>เข้าอู่ติดตั้ง + รีวิว GoogleMap: <span class="highlight">ลด 15%</span></td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>ปั๊มติ๊ก TOP</td>
+          <td><span class="highlight">ลด 10%</span></td>
+          <td>เข้าอู่ติดตั้ง + รีวิว GoogleMap: <span class="highlight">ลด 15%</span></td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>มอเตอร์พัดลม TOP</td>
+          <td><span class="highlight">ลด 10%</span></td>
+          <td>เข้าอู่ติดตั้ง + รีวิว GoogleMap: <span class="highlight">ลด 15%</span></td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>แร็คพวงมาลัย (น้ำมัน/ไฟฟ้า) NEWAIR</td>
+          <td><span class="highlight">ลด 5%</span></td>
+          <td>เข้าอู่ติดตั้ง + รีวิว GoogleMap: <span class="highlight">ลด 10%</span></td>
+          <td>เข้าตั้งศูนย์ (เฉพาะท่าอิฐ): <span class="highlight">ลดค่าตั้งศูนย์ 20%</span> และค่าอะไหล่เป็น <span class="highlight">15%</span></td>
+        </tr>
+        <tr>
+          <td>ปั๊มพาวเวอร์ NEWAIR</td>
+          <td><span class="highlight">ลด 7%</span></td>
+          <td>เข้าอู่ติดตั้ง + รีวิว GoogleMap: <span class="highlight">ลด 12%</span></td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>ปีกนก EEP</td>
+          <td><span class="highlight">1 คู่ ลด 5%</span></td>
+          <td>เข้าอู่ติดตั้ง + รีวิว GoogleMap: <span class="highlight">ลด 9%</span></td>
+          <td>เข้าตั้งศูนย์ (เฉพาะท่าอิฐ): <span class="highlight">ลดค่าตั้งศูนย์ 20%</span> และค่าอะไหล่ <span class="highlight">12%</span></td>
+        </tr>
+        <tr>
+          <td>โช้คอัพ EEP</td>
+          <td><span class="highlight">1 คู่ ลด 4% / รอบคัน ลด 6%</span></td>
+          <td>เข้าอู่ติดตั้ง + รีวิว GoogleMap: <span class="highlight">1 คู่ ลด 7% / รอบคัน ลด 9%</span></td>
+          <td>เข้าตั้งศูนย์ (เฉพาะท่าอิฐ): <span class="highlight">ลดค่าตั้งศูนย์ 20%</span> และค่าอะไหล่ <span class="highlight">1 คู่ ลด 9% / รอบคัน ลด 12%</span></td>
+        </tr>
+        <tr>
+          <td>ดุมล้อ EEP</td>
+          <td><span class="highlight">1 ชิ้น ลด 5%</span></td>
+          <td>เข้าอู่ติดตั้ง + รีวิว GoogleMap: <span class="highlight">ลด 9%</span></td>
+          <td>เข้าตั้งศูนย์ (เฉพาะท่าอิฐ): <span class="highlight">ลดค่าตั้งศูนย์ 20%</span> และค่าอะไหล่ <span class="highlight">12%</span></td>
+        </tr>
+        <tr>
+          <td>ตลับลูกปืนล้อ EEP</td>
+          <td><span class="highlight">1 ชิ้น ลด 5%</span></td>
+          <td>เข้าอู่ติดตั้ง + รีวิว GoogleMap: <span class="highlight">ลด 9%</span></td>
+          <td>เข้าตั้งศูนย์ (เฉพาะท่าอิฐ): <span class="highlight">ลดค่าตั้งศูนย์ 20%</span> และค่าอะไหล่ <span class="highlight">12%</span></td>
+        </tr>
+        <tr>
+          <td>ผ้าเบรก + สายเตือนเบรก รอบคัน</td>
+          <td><span class="highlight">ซื้ออะไหล่ รอบคัน ลด 3%</span></td>
+          <td>เข้าอู่ติดตั้ง + รีวิว GoogleMap: <span class="highlight">ลด 5%</span></td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>จานเบรก + ผ้าเบรก + สายเตือนเบรก รอบคัน</td>
+          <td><span class="highlight">ซื้ออะไหล่ รอบคัน ลด 5%</span></td>
+          <td>เข้าอู่ติดตั้ง + รีวิว GoogleMap: <span class="highlight">ลด 9%</span></td>
+          <td>-</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="promo-box">
+      <h3>🎁 โปรถ่ายน้ำมันเครื่อง (เฉพาะแบรนด์ DTM)</h3>
+      <ul style="list-style: none; padding-left: 0;">
+        <li>✓ ซื้อ <b>น้ำมันเครื่อง DTM 5 ลิตรขึ้นไป</b> <span class="highlight">ฟรีถ่ายน้ำมันเครื่อง</span></li>
+        <li>✓ <b>พิเศษอีกต่อ!</b> ถ้าซื้อ <b>กรองเครื่อง + กรองแอร์ + กรองอากาศ</b> (3 กรองพร้อมกัน)</li>
+        <li>✓ <b>ยี่ห้อ NIBD</b>: ลดกรองทั้งหมด <span class="highlight">7%</span></li>
+        <li>✓ <b>ยี่ห้อ RYGO</b>: ลดกรองทั้งหมด <span class="highlight">20%</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>2️⃣ B2C – แพ็กเข้าติดตั้งที่อู่สุดคุ้ม "คูดสอง"</h2>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>แพ็ก</th>
+          <th>เงื่อนไขซื้อ + ติดตั้ง (เข้าอู่)</th>
+          <th>สิทธิ์ที่ได้รับ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="tag">แพ็กเครื่องยนต์สุดคุ้ม</span></td>
+          <td>เครื่องยนต์ LongBlock : ซื้อสินค้าพร้อมติดตั้ง</td>
+          <td>แถม <span class="highlight">น้ำมันเครื่อง DTM 5 ลิตร</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="note">
+      <b>ทิปเซลส์:</b> ถ้าลูกค้า "เข้าอู่" เริ่มจาก Pack ก่อนเสมอ แล้วค่อยเสนอสิทธิ์เสริม (รีวิว/Welcome)
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>3️⃣ โปรเสริม B2C – ดึงลูกค้าใหม่</h2>
+    
+    <h3>🆕 ลูกค้าใหม่ (Welcome)</h3>
+    <ul style="padding-left: 25px;">
+      <li><b>จองคิวผ่าน LINE OA สาขา</b> และเข้ามาใช้บริการที่อู่</li>
+      <li>รับ <span class="highlight">เช็กรถ 40 รายการ</span> + ของแถม (ผ้าไมโครไฟเบอร์ 2 ผืน + สมุดโน้ต Valvoline 1 เล่ม)</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>4️⃣ B2B</h2>
+    
+    <h3>ตารางส่วนลด B2B (อู่/ร้านอะไหล่)</h3>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>สินค้า</th>
+          <th>ส่วนลดสินค้า</th>
+          <th>หมายเหตุ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>แร็คพวงมาลัย NEWAIR</td>
+          <td><span class="highlight">ลด 5%</span></td>
+          <td>ลดจากโครงสร้างราคาอู่ซ่อม ใน PriceList</td>
+        </tr>
+        <tr>
+          <td>ปีกนก EEP</td>
+          <td><span class="highlight">ลด 3%</span></td>
+          <td>ลดจากโครงสร้างราคาอู่ซ่อม ใน PriceList</td>
+        </tr>
+        <tr>
+          <td>โช้คอัพ EEP</td>
+          <td><span class="highlight">ลด 3%</span></td>
+          <td>ลดจากโครงสร้างราคาอู่ซ่อม ใน PriceList</td>
+        </tr>
+        <tr>
+          <td>ดุมล้อ EEP</td>
+          <td><span class="highlight">ลด 5%</span></td>
+          <td>ลดจากโครงสร้างราคาอู่ซ่อม ใน PriceList</td>
+        </tr>
+        <tr>
+          <td>ตลับลูกปืนล้อ EEP</td>
+          <td><span class="highlight">ลด 5%</span></td>
+          <td>ลดจากโครงสร้างราคาอู่ซ่อม ใน PriceList</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>โปรสินค้า TOP (สำหรับอู่/ร้านอะไหล่)</h3>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>สินค้า</th>
+          <th>ส่วนลด</th>
+          <th>ของแถม</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>คอยล์จุดระเบิด TOP</td>
+          <td><span class="highlight">ลด 15%</span></td>
+          <td>ผ้าไมโครไฟเบอร์ 3 ผืน</td>
+        </tr>
+        <tr>
+          <td>สายหัวเทียน TOP</td>
+          <td><span class="highlight">ลด 15%</span></td>
+          <td>ผ้าไมโครไฟเบอร์ 3 ผืน</td>
+        </tr>
+        <tr>
+          <td>ปั๊มติ๊ก TOP</td>
+          <td><span class="highlight">ลด 13%</span></td>
+          <td>ผ้าไมโครไฟเบอร์ 3 ผืน</td>
+        </tr>
+        <tr>
+          <td>มอเตอร์พัดลม TOP</td>
+          <td><span class="highlight">ลด 13%</span></td>
+          <td>ผ้าไมโครไฟเบอร์ 3 ผืน</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="promo-box">
+      <b>โปรพิเศษเครื่องยนต์:</b> เครื่องยนต์ <span class="highlight">ลดได้สูงสุด 25%</span> เมื่อถ่ายคลิป/ทำคอนเทนต์ได้ทุกขั้นตอนของการติดตั้งเครื่องยนต์ (เฉพาะพื้นที่ กทม. และปริมฑลตามเงื่อนไขที่บริษัทกำหนดเท่านั้น)
+    </div>
+
+    <div class="note">
+      <b>วิธีนับยอด:</b> สะสมยอดซื้อได้ตลอดทั้งเดือน (ตามช่วงโปร) และนำเครดิตไปใช้ในบิลถัดไป ภายใน 30 วัน
+    </div>
+
+    <h3>โปรพิเศษสำหรับอู่/คู่ค้า (ส่วนลดสินค้า + ของแถม) <span class="tag gray">สะสมยอด (LTV Program)</span></h3>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>ยอดซื้อสะสม</th>
+          <th>เครดิต</th>
+          <th>ของแถม</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>15,000 บาทขึ้นไป</td>
+          <td><span class="highlight">500</span></td>
+          <td>แถม ผ้าไมโครไฟเบอร์ + น้ำมันเกียร์</td>
+        </tr>
+        <tr>
+          <td>30,000 บาทขึ้นไป</td>
+          <td><span class="highlight">1,000</span></td>
+          <td>แถม เสื้อ + สมุด</td>
+        </tr>
+        <tr>
+          <td>60,000 บาทขึ้นไป</td>
+          <td><span class="highlight">1,500</span></td>
+          <td>แถม ผ้าคลุมแก้มรถ + ที่เขียบุหรี่ <b>(ของมีจำนวนจำกัด)</b></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="promo-box">
+      <div><b>SKU ที่ใช้สิทธิ์ได้</b></div>
+      <ul style="padding-left: 25px; margin-top: 10px;">
+        <li><b>วิธีนับยอด: สะสมยอดซื้อได้ตลอดทั้งเดือน (ตามช่วงโปร) และนำเครดิตไปใช้ในบิลถัดไป ภายใน 30 วัน</b></li>
+        <li><b>สินค้าทั้งหมด</b> (ยกเว้น <b>ประเภทของเหลว</b> และ
